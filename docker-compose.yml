@@ -1,0 +1,11 @@
+services:
+  multi-db-connector-be:
+    build: .
+    command: gunicorn --bind 0.0.0.0:8090 --workers 1 --timeout 60 --reload core.wsgi:application
+    volumes:
+      - .:/app
+    ports:
+      - "8090:8090"
+    environment:
+      - DEBUG=True
+      - SECRET_KEY=your-dev-secret-key

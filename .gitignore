@@ -1,0 +1,10 @@
+db.sqlite3
+.env
+__pycache__
+.venv
+.vscode
+.idea
+.DS_Store
+.env.example
+.env.prod
+.env.dev
